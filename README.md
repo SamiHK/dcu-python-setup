@@ -104,7 +104,7 @@ Please read this before relying on the setup.
 - **Windows on ARM** (for example Surface Pro X or Snapdragon laptops): not tested.
 - **Linux:** there is no script, but you can run `conda env create -f environment.yml` yourself.
 - **Unusual setups:** Windows user names with spaces or non-English characters, work-managed laptops, antivirus software that blocks scripts, and networks behind a proxy.
-- **Automatic tests:** a GitHub Actions workflow (`.github/workflows/test.yml`) is included to test fresh Windows, Apple Silicon Mac and Intel Mac machines. It has not run yet.
+- **Automatic tests:** a GitHub Actions workflow (`.github/workflows/test.yml`) is included to test fresh Windows, Apple Silicon Mac and Intel Mac machines. It is switched off for now and has not run yet.
 
 If you try it on one of the untested setups, please open an **Issue** and say whether it worked. That helps everyone.
 
