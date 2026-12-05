@@ -31,7 +31,7 @@ fi
 if "$CONDA" env list | grep -q "^dcu "; then
   echo "== Updating the dcu environment..."; "$CONDA" env update -n dcu -f "$YML"
 else
-  echo "== Creating the dcu environment (5-10 minutes)..."; "$CONDA" env create -f "$YML"
+  echo "== Creating the dcu environment (this can take a while)..."; "$CONDA" env create -f "$YML"
 fi
 
 # 4. Add it to Jupyter, test, and make a launcher

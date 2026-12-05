@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 KERNEL = os.environ.get("DCU_KERNEL", "dcu")
 
 nb = nbformat.read(os.path.join(HERE, "test_setup.ipynb"), as_version=4)
-print(f"Running test_setup.ipynb in the '{KERNEL}' kernel (1-3 minutes)...\n")
+print(f"Running test_setup.ipynb in the '{KERNEL}' kernel...\n")
 try:
     NotebookClient(nb, kernel_name=KERNEL, timeout=600, allow_errors=True,
                    resources={"metadata": {"path": HERE}}).execute()
