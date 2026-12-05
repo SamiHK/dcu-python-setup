@@ -127,7 +127,7 @@ If you try it on one of the untested setups, please open an **Issue** and say wh
 | A warning about "Kernel is running over TCP without encryption" | Normal for Jupyter on your own laptop; you can ignore it |
 | A check says FAIL | Run the setup again once. If it still fails, open an Issue with the output |
 | The laptop is slow or runs out of memory | Close other apps and browser tabs. If you don't need TensorFlow, remove it (see Warnings) |
-| Low on disk space after setup | Run `conda clean --all -y` and `pip cache purge` in Terminal or Anaconda Prompt to remove download caches (often 0.5 to 1 GB) |
+| Low on disk space after setup | In Terminal or Anaconda Prompt, run `conda clean --all -y`, then `conda activate dcu` and `pip cache purge`, to remove download caches (often 0.5 to 1 GB) |
 
 ## Removing it
 
