@@ -1,7 +1,8 @@
-# CSC1181 FML: Python 3.14 with the exam's allowed libraries.
+# DCU Python 3.14 setup for CSC1181 (Statistics and Machine Learning)
+# and CSC1143 / CSC1175 (Data Management & Visualisation).
 # Create:  conda env create -f environment.yml
-# Use:     conda activate fml   then   jupyter notebook
-name: fml
+# Use:     conda activate dcu   then   jupyter notebook
+name: dcu
 channels:
   - conda-forge   # free; conda only supplies Python itself
   - nodefaults
@@ -9,17 +10,20 @@ dependencies:
   - python=3.14
   - pip
   - pip:
-      # allowed in the exam
+      # both modules
       - pandas
       - numpy
       - matplotlib
       - seaborn
+      - openpyxl       # only for pd.read_excel
+      # CSC1181 Statistics and Machine Learning (the exam's allowed libraries)
       - scikit-learn
       - statsmodels
       - scipy          # scipy.stats is on the cheat sheet
-      - openpyxl       # only for pd.read_excel
+      # CSC1143 / CSC1175 Data Management & Visualisation (labs)
+      - bokeh
       # Jupyter
       - notebook
       - ipykernel
-      # quiz only (reading Keras code). Intel Mac: delete this line, no build for Python 3.14
+      # CSC1181 quiz only (reading Keras code). Intel Mac: delete this line, no build for Python 3.14
       - tensorflow

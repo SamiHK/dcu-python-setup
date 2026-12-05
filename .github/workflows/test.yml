@@ -20,7 +20,7 @@ jobs:
         run: setup_windows.bat
       - name: Launcher was created
         shell: cmd
-        run: if not exist "Start FML Jupyter.bat" exit 1
+        run: if not exist "Start DCU Jupyter.bat" exit 1
 
   mac:
     strategy:
@@ -36,4 +36,4 @@ jobs:
       - name: Run again (update path)
         run: bash setup_mac.command
       - name: Launcher was created
-        run: test -x "Start FML Jupyter.command"
+        run: test -x "Start DCU Jupyter.command"

@@ -1,6 +1,6 @@
-"""Runs test_setup.ipynb in the fml kernel and reports each check.
+"""Runs test_setup.ipynb in the dcu kernel and reports each check.
 
-Run:  conda activate fml   then   python verify.py
+Run:  conda activate dcu   then   python verify.py
 Every line should say OK. Exit code 0 = ready, 1 = something failed.
 You can also open test_setup.ipynb in Jupyter and run it yourself.
 """
@@ -11,7 +11,7 @@ import nbformat
 from nbclient import NotebookClient
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-KERNEL = os.environ.get("FML_KERNEL", "fml")
+KERNEL = os.environ.get("DCU_KERNEL", "dcu")
 
 nb = nbformat.read(os.path.join(HERE, "test_setup.ipynb"), as_version=4)
 print(f"Running test_setup.ipynb in the '{KERNEL}' kernel (1-3 minutes)...\n")
