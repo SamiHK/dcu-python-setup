@@ -1,0 +1,25 @@
+# CSC1181 FML: Python 3.14 with the exam's allowed libraries.
+# Create:  conda env create -f environment.yml
+# Use:     conda activate fml   then   jupyter notebook
+name: fml
+channels:
+  - conda-forge   # free; conda only supplies Python itself
+  - nodefaults
+dependencies:
+  - python=3.14
+  - pip
+  - pip:
+      # allowed in the exam
+      - pandas
+      - numpy
+      - matplotlib
+      - seaborn
+      - scikit-learn
+      - statsmodels
+      - scipy          # scipy.stats is on the cheat sheet
+      - openpyxl       # only for pd.read_excel
+      # Jupyter
+      - notebook
+      - ipykernel
+      # quiz only (reading Keras code). Intel Mac: delete this line, no build for Python 3.14
+      - tensorflow

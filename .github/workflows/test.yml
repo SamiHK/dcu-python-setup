@@ -1,0 +1,39 @@
+name: setup works
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"   # every Monday: catches new library releases that break things
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fresh setup (installs Miniconda, creates env, runs verify.py)
+        shell: cmd
+        run: setup_windows.bat
+      - name: Run again (update path)
+        shell: cmd
+        run: setup_windows.bat
+      - name: Launcher was created
+        shell: cmd
+        run: if not exist "Start FML Jupyter.bat" exit 1
+
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel]   # Apple Silicon and Intel
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fresh setup (installs Miniconda, creates env, runs verify.py)
+        run: bash setup_mac.command
+      - name: Run again (update path)
+        run: bash setup_mac.command
+      - name: Launcher was created
+        run: test -x "Start FML Jupyter.command"
