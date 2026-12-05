@@ -11,14 +11,33 @@ It also installs openpyxl, so pandas can read Excel files.
 
 > **Please note:** this is a student-made helper, not an official DCU or module resource. For anything about exams (which libraries are allowed, which machines you use), always follow your lecturer's instructions. The exam lab PCs have their own setup; this is only for your own laptop.
 
+## Why this setup
+
+The aim is a **minimal setup that works for everyone**: one Python version, only the libraries the two modules use, and nothing else. Each extra package is one more thing that can break. Fewer packages mean a smaller download, a faster install, and fewer "it works on my laptop but not on yours" problems in the labs. The test notebook then shows quickly whether everything works, so you can spend your time studying instead of fixing installs.
+
+## What your computer needs
+
+These are estimates. The measured figures come from an Apple Silicon Mac; older or slower laptops will take longer.
+
+| | Minimum | Recommended | Notes |
+|---|---|---|---|
+| **Operating system** | Windows 10 or 11 (64-bit), or macOS 12 or newer | | Linux: see "What has been tested" below |
+| **Free storage** | 3 GB | 5 GB | The environment itself is about 1.8 GB, of which TensorFlow is about 1.2 GB. Miniconda and download caches add about 1 GB. Without TensorFlow you need about 1.5 GB in total |
+| **RAM (memory)** | 4 GB | 8 GB or more | The test notebook peaks at about 0.7 GB. Jupyter and your browser need more on top of that |
+| **CPU (processor)** | Any 64-bit processor from about 2012 onwards | 4 or more cores | TensorFlow on Windows needs a processor with AVX support (almost every Intel or AMD processor made since about 2012). No graphics card (GPU) is needed |
+| **Internet** | Needed during setup | | About 1 to 1.5 GB to download |
+
+**Running times (estimates):**
+
+- **Setup:** about 5 to 15 minutes, mostly downloading.
+- **Test notebook:** about 10 seconds on a recent laptop; up to a minute or two on an older one.
+- **Starting Jupyter:** a few seconds.
+
 ## Before you start
 
-- **Time:** about 5 to 15 minutes, depending on your internet connection.
-- **Download:** about 1 to 1.5 GB (TensorFlow is the largest part).
-- **Disk space:** about 3 GB free.
-- **Internet:** needed for the whole setup.
 - **Admin rights:** not needed. Everything is installed in your own user folder.
-- **Your existing Python:** left as it is. If you already have Anaconda or Miniconda, the setup uses it and only adds one new environment called `dcu`. If you have neither, it installs Miniconda (about 100 MB) in your user folder.
+- **Your existing Python:** left as it is. If you already have Anaconda or Miniconda, the setup uses it and only adds one new environment called `dcu`. If you have neither, it installs Miniconda (about 100 MB download) in your user folder.
+- **Power and connection:** plug in your laptop and use a stable connection (not a phone hotspot with a data limit). Please don't let the laptop go to sleep during the setup.
 
 ## Steps
 
@@ -107,6 +126,8 @@ If you try it on one of the untested setups, please open an **Issue** and say wh
 | Intel Mac: "TensorFlow skipped" | Expected (see above). The other checks should still pass |
 | A warning about "Kernel is running over TCP without encryption" | Normal for Jupyter on your own laptop; you can ignore it |
 | A check says FAIL | Run the setup again once. If it still fails, open an Issue with the output |
+| The laptop is slow or runs out of memory | Close other apps and browser tabs. If you don't need TensorFlow, remove it (see Warnings) |
+| Low on disk space after setup | Run `conda clean --all -y` and `pip cache purge` in Terminal or Anaconda Prompt to remove download caches (often 0.5 to 1 GB) |
 
 ## Removing it
 
@@ -135,3 +156,9 @@ Then run the setup script again.
 ## Licence
 
 MIT: free to use, change and share.
+
+## If this helped you
+
+If this saved you some time, please give the repository a **star** (the ☆ button at the top right of this page). It helps other students find it. Suggestions and fixes are welcome through Issues or pull requests.
+
+Wishing you all the very best with your studies and your exams. **Happy exams!**
