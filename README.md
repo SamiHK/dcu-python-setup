@@ -1,7 +1,5 @@
 # FML Python setup (CSC1181)
 
-[![setup works](https://github.com/SamiHK/fml-python-setup/actions/workflows/test.yml/badge.svg)](https://github.com/SamiHK/fml-python-setup/actions/workflows/test.yml)
-
 One-click setup of **Python 3.14 + Jupyter** with exactly the libraries allowed in the FML exam: pandas, numpy, matplotlib, seaborn, scikit-learn, statsmodels, scipy and tensorflow (plus openpyxl for Excel files). Nothing else.
 
 It uses your Anaconda or Miniconda if you have one; if not, it installs Miniconda (~100 MB) for you. It only adds one environment called `fml`, so your other Python setups are untouched.
@@ -45,7 +43,7 @@ Open `test_setup.ipynb` in Jupyter to see the code, the tables and the plots; it
 
 Run the check again any time: `conda activate fml` then `python verify.py`.
 
-The badge at the top is the same test running automatically on fresh **Windows**, **Apple Silicon Mac** and **Intel Mac** machines (GitHub Actions), on every change and every Monday.
+The same test runs automatically on fresh **Windows**, **Apple Silicon Mac** and **Intel Mac** machines (GitHub Actions), on every change and every Monday.
 
 ## Make it yours (fork it)
 
