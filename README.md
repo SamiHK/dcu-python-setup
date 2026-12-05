@@ -88,7 +88,6 @@ I want to be upfront about this.
 
 - **Windows:** I haven't been able to run it on a Windows PC yet.
 - **Intel Macs:** not tested. TensorFlow is skipped there on purpose, because Google doesn't provide TensorFlow for Python 3.14 on Intel Macs.
-- **Installing Miniconda from scratch:** not tested on either system.
 - **Windows on ARM** (for example Surface Pro X or Snapdragon laptops): not tested.
 - **Linux:** there's no script, but `conda env create -f environment.yml` should do the job.
 - **Unusual setups:** Windows user names with spaces or non-English characters, work-managed laptops, antivirus that blocks scripts, networks behind a proxy.
