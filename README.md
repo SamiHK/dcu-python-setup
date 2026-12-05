@@ -43,7 +43,7 @@ Open `test_setup.ipynb` in Jupyter to see the code, the tables and the plots; it
 
 Run the check again any time: `conda activate fml` then `python verify.py`.
 
-The same test runs automatically on fresh **Windows**, **Apple Silicon Mac** and **Intel Mac** machines (GitHub Actions), on every change and every Monday.
+The same test is set up to run automatically on fresh **Windows**, **Apple Silicon Mac** and **Intel Mac** machines (GitHub Actions), on every change and every Monday.
 
 ## Make it yours (fork it)
 
